@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "670158439553",
+    "project_id": "prak3-pramob-c5eb2",
+    "storage_bucket": "prak3-pramob-c5eb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670158439553:android:d4d169f3e8ff6b5730b980",
+        "android_client_info": {
+          "package_name": "com.example.todo_firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi7MFOWJIovdvexlFbzFA1t732-cbKrjI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
